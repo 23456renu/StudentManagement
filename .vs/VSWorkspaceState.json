@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\StudentManagement",
+    "\\StudentManagement\\Controllers",
+    "\\StudentManagement\\Data",
+    "\\StudentManagement\\Models",
+    "\\StudentManagement\\Views",
+    "\\StudentManagement\\Views\\Student"
+  ],
+  "PreviewInSolutionExplorer": false
+}

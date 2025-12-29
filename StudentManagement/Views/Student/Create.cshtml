@@ -1,0 +1,52 @@
+﻿@model StudentManagement.Models.Student
+
+<h2>Create Student</h2>
+
+<style>
+    .form-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+
+    .form-row label {
+        width: 80px;
+        font-weight: bold;
+    }
+
+    .form-row input {
+        width: 250px;
+        padding: 4px;
+    }
+</style>
+
+<form asp-action="Create" method="post">
+
+    <div class="form-row">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+    <span asp-validation-for="Name" style="color:red"></span>
+
+    <div class="form-row">
+        <label asp-for="Grade"></label>
+        <input asp-for="Grade" />
+    </div>
+    <span asp-validation-for="Grade" style="color:red"></span>
+
+    <div class="form-row">
+        <label asp-for="Email"></label>
+        <input asp-for="Email" />
+    </div>
+    <span asp-validation-for="Email" style="color:red"></span>
+
+    <br />
+
+    <button type="submit">Create</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
